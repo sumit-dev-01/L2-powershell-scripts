@@ -125,7 +125,7 @@ th { background: #ddd; }
 
 $header = @"
 <h1>BootLab Diagnostics - Disk Health Report</h1>
-<p class="info">bootlab_diagnostics@outlook.com | 7605898735</p>
+<p class="info">bootlab_diagnostics@outlook.com </p>
 <p class="info">Computer: $env:COMPUTERNAME | Date: $(Get-Date -Format 'dd-MM-yyyy HH:mm')</p>
 "@
 
